@@ -1,0 +1,16 @@
+Personal Knowledge Base - Sample Document
+
+Title: Introduction to Retrieval-Augmented Generation
+
+Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with large language models. It allows LLMs to access external knowledge that they weren't trained on.
+
+Key Components:
+1. Retriever: Fetches relevant documents from a knowledge base
+2. Generator: Uses the retrieved documents to generate answers
+3. Fusion: Combines retrieval and generation in a coherent pipeline
+
+Why RAG Matters:
+- Reduces hallucinations
+- Provides up-to-date information
+- Enables domain-specific knowledge
+- Allows source attribution
